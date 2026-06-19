@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRYOSAT</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom CSS for a smooth transition */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            transition: background-color 0.3s ease;
+        }
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        .page.active {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .event-card, .form-container {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .event-card:hover, .form-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+        
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between">
+            <div class="text-2xl font-bold text-gray-800 mb-4 sm:mb-0">
+                <img src="NCT LOGO.png">
+                <a href="#" class="navigate" data-page="home-page"></a><center>CRYOSAT EVENT</center>
+                
+                
+            </div>
+            <ul class="flex flex-wrap justify-center sm:justify-start space-x-2 sm:space-x-4">
+                <li><a href="#" class="navigate text-gray-600 hover:text-blue-600 transition duration-300 font-medium px-3 py-2 rounded-md" data-page="home-page">Home</a></li>
+                <li><a href="#" class="navigate text-gray-600 hover:text-blue-600 transition duration-300 font-medium px-3 py-2 rounded-md" data-page="technical-events-page">Technical Events</a></li>
+                <li><a href="#" class="navigate text-gray-600 hover:text-blue-600 transition duration-300 font-medium px-3 py-2 rounded-md" data-page="non-technical-events-page">Non-Technical Events</a></li>
+                <li><a href="#" class="navigate text-gray-600 hover:text-blue-600 transition duration-300 font-medium px-3 py-2 rounded-md" data-page="contact-us-page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- Home Page -->
+        <section id="home-page" class="page active">
+            <div class="bg-white p-8 sm:p-12 rounded-lg shadow-lg text-center">,
+                <img src="cryosat25.png">
+
+                <h1 class="text-3xl sm:text-5xl font-extrabold text-pink-900 mb-4">About CRYOSAT</h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">an annual event that brings together students, faculty, and industry professionals for a day of learning, competition, and networking. Our symposium features a variety of technical and non-technical events designed to challenge participants and foster innovation. Discover and register for a wide range of exciting events, from competitive tech challenges to fun-filled creative competitions. Your next great experience is just a click away.</p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="navigate bg-blue-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition duration-300" data-page="technical-events-page">Explore Technical Events</a>
+                    <a href="#" class="navigate bg-gray-200 text-gray-800 font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-gray-300 transition duration-300" data-page="non-technical-events-page">Explore Non-Technical Events</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Events Page -->
+         
+        <section id="technical-events-page" class="page">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Technical Events</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Event 1 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="photo-1709715357520-5e1047a2b691.jpg" alt="Hackathon" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Paper presentation</h3>
+                        <p class="text-gray-600 text-sm mb-4">TOPIC:open Topic<br>
+                            SLIDES:min 10 slides<br>
+                            TEAM COMPOSITION:4 members<br>
+                            ABOUT:A project presentation is a structured showcase of a project's goals, methodology, results, and outcomes to stakeholders or audience.<br>
+                        </p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="Code Blitz Hackathon">Register</button>
+                    </div>
+                </div>
+                <!-- Event 2 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="istockphoto-1830042746-612x612.jpg" alt="AI Workshop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Project presentation</h3>
+                        <p class="text-gray-600 text-sm mb-4">TOPIC:open Topic<br>
+                            TEAM COMPOSITION:4 members<br>ABOUT:Project preparation involves defining scope, objectives, and timelines, while identifying potential risks and resources. A well-prepared project plan ensures successful execution and delivery.</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="AI for Good Workshop">Register</button>
+                    </div>
+                </div>
+                <!-- Event 3 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="images.jpg" alt="Robotics Challenge" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Multimedia presentation</h3>
+                        <p class="text-gray-600 text-sm mb-4">Design, build, and battle your own robots in this high-stakes competition.</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="Robotics Battle Royale">Register</button>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Non-Technical Events Page -->
+        <section id="non-technical-events-page" class="page">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Non-Technical Events</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Event 1 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="Importance-of-Connections-in-Business-1.jpg" alt="Debate" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Connections</h3>
+                        <p class="text-gray-600 text-sm mb-4">A platform to sharpen your public speaking and critical thinking skills.</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="The Great Debate">Register</button>
+                    </div>
+                </div>
+                <!-- Event 2 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="download.jpg" alt="Quiz" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">movie Knowledge</h3>
+                        <p class="text-gray-600 text-sm mb-4">Test your knowledge on a wide range of topics and win exciting prizes.</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="General Knowledge Quiz">Register</button>
+                    </div>
+                </div>
+                <!-- Event 3 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="c1b25ad0343c091f19b6884bc168413e.jpg" alt="Photography" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Freeze the moment</h3>
+                        <p class="text-gray-600 text-sm mb-4">Capture the world through your lens. Submit your best shots and win!</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="Shutterbug Photography">Register</button>
+                    </div>
+                </div>
+                <!-- Event 4 -->
+                <div class="event-card bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="game.webp" alt="Cooking" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">fun games</h3>
+                        <p class="text-gray-600 text-sm mb-4">A cooking competition for food enthusiasts. Bring your culinary skills to the table.</p>
+                        <button class="register-btn w-full bg-blue-500 text-white font-bold py-2 px-4 rounded-md hover:bg-blue-600 transition duration-300" data-event-name="MasterChef Showdown">Register</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us Page -->
+        <section id="contact-us-page" class="page">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 text-center">Contact Us</h2>
+            <div class="form-container bg-white p-8 rounded-lg shadow-lg max-w-lg mx-auto">
+                <form id="contact-form" action="#" method="post">
+                    <div class="mb-4">
+                        <label for="name" class="block text-gray-700 font-medium mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                        <textarea id="message" name="message" rows="4" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-3 px-4 rounded-md hover:bg-blue-700 transition duration-300">Send Message</button>
+                </form>
+                <div id="contact-message" class="mt-4 hidden p-4 rounded-md text-center"></div>
+            </div>
+        </section>
+
+        <!-- Registration Page (Hidden by default) -->
+        <section id="registration-page" class="page">
+            <h2 id="registration-title" class="text-3xl font-bold text-gray-800 mb-6 text-center">Register for Event</h2>
+            <div class="form-container bg-white p-8 rounded-lg shadow-lg max-w-lg mx-auto">
+                <form id="registration-form" action="#" method="post">
+                    <div class="mb-4">
+                        <label for="reg-name" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                        <input type="text" id="reg-name" name="name" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="reg-email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                        <input type="email" id="reg-email" name="email" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="reg-college" class="block text-gray-700 font-medium mb-2">College/University</label>
+                        <input type="text" id="reg-college" name="college" class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                    </div>
+                    <input type="hidden" id="reg-event-name" name="event">
+                    <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-3 px-4 rounded-md hover:bg-blue-700 transition duration-300">Complete Registration</button>
+                </form>
+                <div id="registration-message" class="mt-4 hidden p-4 rounded-md text-center"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const pages = document.querySelectorAll('.page');
+            const navLinks = document.querySelectorAll('.navigate');
+            const registerButtons = document.querySelectorAll('.register-btn');
+            const registrationForm = document.getElementById('registration-form');
+            const contactForm = document.getElementById('contact-form');
+            const registrationTitle = document.getElementById('registration-title');
+            const registrationMessage = document.getElementById('registration-message');
+            const contactMessage = document.getElementById('contact-message');
+
+            /**
+             * Function to show the selected page and hide all others.
+             * @param {string} pageId - The ID of the page to show.
+             */
+            function showPage(pageId) {
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+                document.getElementById(pageId).classList.add('active');
+                window.scrollTo(0, 0); // Scroll to top on page change
+            }
+
+            // Add event listeners for navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const pageId = link.getAttribute('data-page');
+                    showPage(pageId);
+                });
+            });
+
+            // Add event listeners for event registration buttons
+            registerButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const eventName = button.getAttribute('data-event-name');
+                    registrationTitle.textContent = `Register for ${eventName}`;
+                    document.getElementById('reg-event-name').value = eventName;
+                    showPage('registration-page');
+                });
+            });
+
+            // Handle registration form submission
+            registrationForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // In a real application, you would send this data to a server.
+                // For this example, we just show a success message.
+                const eventName = document.getElementById('reg-event-name').value;
+                registrationMessage.textContent = `Thank you for registering for ${eventName}! We've received your information.`;
+                registrationMessage.classList.add('bg-green-100', 'text-green-800');
+                registrationMessage.classList.remove('hidden');
+                registrationForm.reset();
+            });
+            
+            // Handle contact form submission
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // In a real application, this would also go to a server.
+                contactMessage.textContent = "Thank you for your message! We'll get back to you soon.";
+                contactMessage.classList.add('bg-green-100', 'text-green-800');
+                contactMessage.classList.remove('hidden');
+                contactForm.reset();
+            });
+
+            // Initially show the home page
+            showPage('home-page');
+        });
+    </script>
+</body>
+</html>
